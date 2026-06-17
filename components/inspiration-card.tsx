@@ -38,7 +38,7 @@ export function InspirationCard({
 
   return (
     <>
-      <div className="p-4 border border-stone-200 rounded-lg bg-white hover:border-stone-400 transition-colors">
+      <div className="p-4 rounded-lg backdrop-blur-md border-2 border-white/30 shadow-[0_8px_32px_rgba(34,211,238,0.08),inset_0_1px_1px_rgba(255,255,255,0.4)] bg-gradient-to-br from-cyan-50/40 via-emerald-50/30 to-violet-50/40 hover:shadow-[0_12px_40px_rgba(34,211,238,0.15),inset_0_1px_1px_rgba(255,255,255,0.5)] hover:from-cyan-50/60 hover:via-emerald-50/50 hover:to-violet-50/60 hover:border-white/50 transition-all duration-500">
         <div className="flex items-start justify-between gap-3">
           <div className="flex-1 min-w-0">
             <a
