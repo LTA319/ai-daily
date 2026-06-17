@@ -38,4 +38,30 @@
   .newspaper-thin-divider {
     @apply border-t border-stone-300 my-4;
   }
+
+  /* 报纸卡片悬停效果 */
+  .feed-card {
+    @apply transition-all duration-200;
+  }
+  .feed-card:hover {
+    @apply bg-stone-50;
+  }
+
+  /* 截图区域优化 — 确保导出时背景正确 */
+  #daily-content {
+    @apply bg-stone-50;
+  }
+
+  /* 标题截断 */
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* 选中文本颜色 */
+  ::selection {
+    @apply bg-stone-200 text-stone-900;
+  }
 }
